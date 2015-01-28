@@ -3,20 +3,31 @@ Welcome to the openDataPolicy_stlco wiki!
 Open Data Policy Comparisons: [https://docs.google.com/spreadsheet/ccc?key=0Ap0CEAgs-R_odFc0Qk1WNHdIUDE3bUNVd1U3WUlnblE&usp=drive_web#gid=0](https://docs.google.com/spreadsheet/ccc?key=0Ap0CEAgs-R_odFc0Qk1WNHdIUDE3bUNVd1U3WUlnblE&usp=drive_web#gid=0)
 
 Whereas, the government of St. Louis County, through its 2013 Strategic Plan, seeks to ensure its citizens are engaged, live in desirable, connected communities, and have access to opportunities; and
+
 Whereas, St. Louis County is committed to creating an unprecedented level of openness in County government; and
+
 Whereas, the adoption of open data standards and policies increases citizen access to services, improves transparency and access to public information, increases coordination, accountability, and efficiencies among county agencies and partner organizations across public, nonprofit, and private sectors; and
+
 Whereas, by sharing data freely, St. Louis County seeks to develop opportunities for economic development, commerce, increased investment and civic engagement for citizens of St. Louis County and the surrounding region; and 
+
 Whereas, the government of St. Louis County strives to promptly respond to inquiries, deliver services, and consistently seeks to gather feedback, monitor, and improve services; and
+
 Whereas, public participation and involvement will engage more minds, generate more dynamic and innovative ideas; and
+
 Whereas, online government interactions should be convenient for citizens and businesses; and
+
 Whereas, online government interactions improve cost-effectiveness and accuracy of government operations; and
+
 Whereas, all efforts to protect the privacy, security, and the confidentiality of private information, in accordance with RSMo. Section 610.021 and the St. Louis County Website Privacy Statement, need to be taken; and
+
 Whereas, by publishing structured standardized data in machine-readable formats, St. Louis County seeks to create new opportunities for information from different sources to be combined and visualized in new ways, to encourage the regional community to develop software applications and tools to collect, organize, analyze, and share public data in new and innovative ways, and for citizens to browse, interpret and draw attention to trends or issues with greater efficiency; and
+
 Whereas, the Greater St. Louis region shares common infrastructure, economy, and history, so sharing information freely and collaboratively will bring greater success for all area jurisdictions and citizens. St. Louis County seeks to be a leader and convener in our region around issues of data sharing and best practices; and
 
 WHEREAS, in commitment to the spirit of Open Government, St. Louis County will consider public information to be open by default and will proactively publish data and data containing information, subject to the requirements and non-discretionary limitations upon the disclosure of data as set forth in the Missouri Sunshine Law, RSMo. Chapter 610, and any other applicable state or federal law or regulation.
 
 Now, therefore, be it promulgated by Executive Order of the Honorable Charlie A. Dooley, County Executive of St. Louis County as follows:
+
 DEFINITIONS. As used in this legislation, the terms below shall have the following definitions:
 "Data" means final versions of statistical or factual information that (1) are in alphanumeric or geographical information system form reflected in a list, table, graph, chart, map, or other non narrative format that can be digitally transmitted or processed; (2) are regularly created or maintained by or on behalf of a governmental entity and (3) record a measurement, transaction or determination or provide information on government services, initiative, and resources related to the mission of the covered government entity.
 “Public data” means data that is available for inspection by the public under any provision of law and is maintained on a computer system by or on behalf of the County.
