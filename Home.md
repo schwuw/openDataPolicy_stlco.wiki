@@ -26,7 +26,7 @@ Whereas, the Greater St. Louis region shares common infrastructure, economy, and
 
 WHEREAS, in commitment to the spirit of Open Government, St. Louis County will consider public information to be open by default and will proactively publish data and data containing information, subject to the requirements and non-discretionary limitations upon the disclosure of data as set forth in the Missouri Sunshine Law, RSMo. Chapter 610, and any other applicable state or federal law or regulation.
 
-Now, therefore, be it promulgated by Executive Order of the Honorable Charlie A. Dooley, County Executive of St. Louis County as follows:
+Now, therefore, be it promulgated by Executive Order of the Honorable Steve Stenger, County Executive of St. Louis County as follows:
 
 DEFINITIONS. As used in this legislation, the terms below shall have the following definitions:
 "Data" means final versions of statistical or factual information that (1) are in alphanumeric or geographical information system form reflected in a list, table, graph, chart, map, or other non narrative format that can be digitally transmitted or processed; (2) are regularly created or maintained by or on behalf of a governmental entity and (3) record a measurement, transaction or determination or provide information on government services, initiative, and resources related to the mission of the covered government entity.
